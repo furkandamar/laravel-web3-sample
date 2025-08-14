@@ -1,0 +1,28 @@
+[
+  {"inputs":[],"name":"WASH_PRICE","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],"stateMutability":"view","type":"function"},
+  {"inputs":[],"name":"totalWashes","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],"stateMutability":"view","type":"function"},
+  {"inputs":[{"internalType":"address","name":"user","type":"address"}],"name":"getWashesCountByAddress","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],"stateMutability":"view","type":"function"},
+
+  {"inputs":[{"internalType":"uint256","name":"offset","type":"uint256"},{"internalType":"uint256","name":"limit","type":"uint256"}],
+   "name":"getWashes",
+   "outputs":[
+     {"internalType":"address[]","name":"customers","type":"address[]"},
+     {"internalType":"uint64[]","name":"timestamps","type":"uint64[]"}
+   ],
+   "stateMutability":"view","type":"function"},
+
+  {"inputs":[{"internalType":"address","name":"user","type":"address"},{"internalType":"uint256","name":"offset","type":"uint256"},{"internalType":"uint256","name":"limit","type":"uint256"}],
+   "name":"getWashesByAddress",
+   "outputs":[
+     {"internalType":"address[]","name":"customers","type":"address[]"},
+     {"internalType":"uint64[]","name":"timestamps","type":"uint64[]"}
+   ],
+   "stateMutability":"view","type":"function"},
+  {"inputs":[],"name":"wash","outputs":[],"stateMutability":"payable","type":"function"},
+  {"anonymous":false,"inputs":[
+      {"indexed":true,"internalType":"address","name":"customer","type":"address"},
+      {"indexed":true,"internalType":"uint256","name":"washId","type":"uint256"},
+      {"indexed":false,"internalType":"uint256","name":"amount","type":"uint256"},
+      {"indexed":false,"internalType":"uint64","name":"at","type":"uint64"}
+  ],"name":"Washed","type":"event"}
+]
