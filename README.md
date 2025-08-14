@@ -35,6 +35,17 @@ The contract allows users to perform car washes for 0.01 ETH and permanently rec
 
 ## Usage
 
+> [!NOTE]
+>
+> Add these to your .env file and edit them to your liking. 
+
+````
+ETH_RPC_URL=https://ethereum-sepolia-rpc.publicnode.com
+ETH_CHAIN_ID=11155111 #sepolia eth chain id
+ETH_PRIVATE_KEY=YOUR_WALLET_PKEY
+CONTRACT_ADDRESS=YOUR_CONTRACT #CarWash contract address 0x7145BFdAAe7130832DFC8225968a3706aBf484B1
+````
+
 #### Get Wash Price
 ```
 GET /api/price
